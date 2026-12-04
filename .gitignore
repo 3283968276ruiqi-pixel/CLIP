@@ -1,0 +1,18 @@
+
+# Dataset
+data/
+
+# Model checkpoints
+checkpoints/*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter temporary files
+*.tmp
