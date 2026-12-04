@@ -16,3 +16,8 @@ venv/
 
 # Jupyter temporary files
 *.tmp
+# Local Anaconda files
+anaconda_projects/db/project_filebrowser.db
+
+# Model weights
+*.pth
